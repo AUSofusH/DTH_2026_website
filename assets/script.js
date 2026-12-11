@@ -53,8 +53,6 @@ const moveCarousel = (e, direction) => {
         console.log(typeof artInFocus);
         console.log(artInFocus);
         artInFocus = artInFocus.toString();
-        e.srcElement.setAttribute("disabled", "");
-        e.srcElement.classList.add("btnDisabled");
         featureArt(artInFocus);
       }
       break;
@@ -64,8 +62,6 @@ const moveCarousel = (e, direction) => {
         console.log(typeof artInFocus);
         console.log(artInFocus);
         artInFocus = artInFocus.toString();
-        e.srcElement.setAttribute("disabled", "");
-        e.srcElement.classList.add("btnDisabled");
         featureArt(artInFocus);
       } else if (direction == "next") {
         artInFocus = parseInt(artInFocus) + 1;
