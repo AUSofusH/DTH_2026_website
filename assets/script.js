@@ -57,6 +57,7 @@ const moveCarousel = (e, direction) => {
         e.srcElement.classList.add("btnDisabled");
         featureArt(artInFocus);
       }
+      break;
       case 3:
       if (direction == "prev") {
         artInFocus = parseInt(artInFocus) - 1;
