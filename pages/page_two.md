@@ -1,4 +1,4 @@
-# The disadvantages of open source software: 
+# The disadvantages of open source software
 
 ### Liability: 
 

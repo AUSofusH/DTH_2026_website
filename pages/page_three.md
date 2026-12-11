@@ -1,4 +1,4 @@
-# A useful open-source project:
+# A useful open-source project
 
 ### Tesseract OCR Engine 
 

@@ -1,4 +1,4 @@
-# The Advantages of open source software: 
+# The Advantages of open source software 
 
 ### Response time: 
 
