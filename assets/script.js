@@ -4,13 +4,14 @@ const articles = Array.from(document.getElementsByClassName("carouselArt"));
 const btnLeft = document.getElementById("carouselBtnLeft");
 const btnRight = document.getElementById("carouselBtnRight");
 
-let artInFocus;
-
-articles.forEach((art) => {
-  if (!art.classList.contains("outOfFocusArt")) {
-    return (artInFocus = art.dataset.artid);
-  }
-});
+const pageToArticle = {
+  page_one: "1",
+  page_two: "2",
+  page_three: "3",
+  page_four: "4",
+};
+const selectedPage = new URLSearchParams(window.location.search).get("page") || "page_one";
+let artInFocus = pageToArticle[selectedPage] || articles[0]?.dataset.artid;
 
 const featureArt = (i) => {
   articles.forEach((art) => {
@@ -23,6 +24,8 @@ const featureArt = (i) => {
     }
   });
 };
+
+featureArt(artInFocus);
 
 const moveCarousel = (e, direction) => {
   console.log(typeof artInFocus);
