@@ -13,6 +13,7 @@
   --purple: #ceaeea;
   --red: #f22c43;
   --yellow: #fddd0d;
+  --dark-blue: #0d2420;
   --projectFont: VT323, Arial, sans-serif;
 }
 
@@ -112,14 +113,14 @@ h1 {
   left: 0;
   width: 100%;
   height: 50px;
-  background: linear-gradient(to bottom, transparent, var(--white));
+  background: linear-gradient(to bottom, transparent, var(--black));
   pointer-events: none;
 }
 
 .carouselArt img {
   width: 100%;
   aspect-ratio: 2 / 1;
-  background-color: var(--light-blue);
+  background-color: var(--dark-blue);
 }
 
 #carouselBtnContainer {
@@ -129,10 +130,10 @@ h1 {
 }
 
 .carouselBtn {
-  background-color: var(--white);
+  background-color: var(--black);
   outline: none;
   border: none;
-  color: var(--blue);
+  color: rgb(65, 165, 51);
   font-size: 48px;
   margin: 0 40px;
   transition: ease-in-out, 0.3s;
@@ -147,7 +148,7 @@ h1 {
 /* footer */
 
 footer {
-  background-color: var(--light-blue);
+  background-color: var(--dark-blue);
   margin: 0;
 }
 
@@ -232,11 +233,6 @@ main img {
   
   transform: scale(1);
 }
-
-#page_two h2 { color: var(--black); }
-
-}
-
 #totalCount {
   align-self: center;
   margin: 0;
