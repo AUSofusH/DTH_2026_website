@@ -7,7 +7,7 @@
 :root {
   --white: #ffffff;
   --black: #000000;
-  --blue: #5899e2;
+  --blue: rgb(65, 165, 51);
   --light-blue: #d6eaff;
   --green: #9de38c;
   --purple: #ceaeea;
@@ -148,7 +148,7 @@ h1 {
 /* footer */
 
 footer {
-  background-color: var(--dark-blue);
+  background-color: var(--black);
   margin: 0;
 }
 
