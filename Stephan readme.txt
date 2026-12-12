@@ -1,0 +1,1 @@
+Hello Stephan! I had a little too much fun messing around with the website after the deadline, i apologize in advance for the possible effect on your eyesight if you do take a look at that version, though the carousel finally does something. Thanks again for an excellent class!
