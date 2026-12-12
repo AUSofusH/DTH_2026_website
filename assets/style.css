@@ -24,6 +24,8 @@ body {
   margin: 0;
   font-weight: 400;
   font-size: x-large;
+  background-color: var(--black);
+  color: var(--white);
 }
 
 /* some of HTML elements come with element specific style, we want to remove it so we can style them ourselves */
